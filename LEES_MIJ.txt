@@ -1,0 +1,30 @@
+FOTO'S TOEVOEGEN – Grautman & Smit website
+==========================================
+
+Plaats de volgende afbeeldingen in deze map (images/):
+
+  logo.png          – Het logo van Grautman & Smit
+                      Aanbevolen formaat: PNG transparant, ±300×100 px
+
+  og-image.jpg      – Social media preview afbeelding
+                      Verplicht formaat: 1200×630 px (JPG/PNG)
+                      Gebruik bijv. een foto van het kantoor of team met logo overlay
+
+  hero.jpg          – Grote hero-foto op de homepagina
+                      Aanbevolen: portretformaat, minimaal 800×1000 px
+                      Bijv. foto van Grada & Madeleine samen of kantoorexterieur
+
+  kantoor.jpg       – Foto van het kantoor interieur/werksfeer
+                      Aanbevolen: vierkant, minimaal 800×800 px
+
+  grada.jpg         – Professionele foto van Grada Grautman
+                      Aanbevolen: liggend, 4:3 verhouding, minimaal 800×600 px
+
+  madeleine.jpg     – Professionele foto van Madeleine Smit
+                      Aanbevolen: liggend, 4:3 verhouding, minimaal 800×600 px
+
+TIPS:
+- Gebruik JPG voor foto's, PNG voor logo
+- Comprimeer afbeeldingen (bijv. via tinypng.com) voor snelheid
+- Zorg voor goede belichting en professionele uitstraling
+- Zelfde stijl/achtergrond voor Grada en Madeleine is aan te bevelen
